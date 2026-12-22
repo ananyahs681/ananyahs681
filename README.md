@@ -4,6 +4,11 @@
 
 📍 Bengaluru, India
 
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ananya-h-s/)
+[![Resume](https://img.shields.io/badge/Download_Resume-DC2626?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Ananya_HS_Resume.pdf)
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ananyahs681)
+
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
@@ -142,6 +147,8 @@ Deployed a MERN stack travel application using a multi-tier AWS architecture.
 
 **Tech Stack:** AWS, EC2, ALB, Linux, Nginx, React, Node.js, MongoDB
 
+[View Repository](https://github.com/ananyahs681/TravelMemory-AWS-Deployment)
+
 ---
 
 ### 🐳 Microservices Containerization
@@ -188,6 +195,22 @@ Designed a secure Linux and AWS-based infrastructure for trainer and student fil
 - Explored Terraform-based infrastructure provisioning.
 
 **Tech Stack:** Python, Flask, Docker, Terraform
+
+[View Repository](https://github.com/ananyahs681/flask-voting-app)
+
+---
+
+### 🛠️ DevOps Practice Assignments
+
+**Status:** Ongoing hands-on practice
+
+A collection of practical assignments documenting my
+Cloud and DevOps learning journey.
+
+Focused on strengthening infrastructure, automation,
+system administration and troubleshooting skills.
+
+[View Repository](https://github.com/ananyahs681/DevOps-Practice-Assignments)
 
 ---
 
