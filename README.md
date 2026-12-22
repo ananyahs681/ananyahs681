@@ -284,7 +284,7 @@ This experience helped me develop a strong foundation in software engineering, p
 ## 🤝 Connect With Me
 
 - GitHub: [ananyahs681](https://github.com/ananyahs681)
-- Linkedin: [ananyahs](linkedin.com/in/ananya-h-s/)
+- Linkedin: [ananyahs](https://www.linkedin.com/in/ananya-h-s/)
 - Phone: +91 8951481254
 - Location: Bengaluru, Karnataka, India
 - Open to relevant Software Development, Cloud and DevOps opportunities.
