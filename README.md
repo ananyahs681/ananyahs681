@@ -196,7 +196,7 @@ Designed a secure Linux and AWS-based infrastructure for trainer and student fil
 
 **Tech Stack:** Python, Flask, Docker, Terraform
 
-[View Repository](https://github.com/ananyahs681/flask-voting-app)
+[View Repository](https://github.com/ananyahs681/flask-voting-app/tree/devops-aws-deployment)
 
 ---
 
